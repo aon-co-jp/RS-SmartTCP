@@ -112,3 +112,7 @@ cargo test
 ## ライセンス
 
 Apache-2.0
+
+---
+
+作者 / Author: MASAHIRO ISHIZUKA (https://github.com/aon-co-jp)
