@@ -43,7 +43,7 @@
 //! 決定論的な2値判定**として実装したものであり、`RS-SmartTCP`という
 //! 名前は「Smart-TCPに着想を得た、このエコシステム(`aon-co-jp`)独自の
 //! 実装」であることを示す(既存の`RS-`接頭辞の命名規則に準拠、
-//! `RS-Git`/`RS-Guard`/`RS-JSON`等と同じ扱い)。論文の同名プロトコルと
+//! `RS-Git`/`RS-Guard`/`RJSON`等と同じ扱い)。論文の同名プロトコルと
 //! 混同しないこと。
 //!
 //! [`NetworkQualityMonitor`]がSRTT・RTTVARを追跡し、両方が閾値未満
@@ -55,7 +55,7 @@
 //! ## このエコシステムでの利用箇所
 //!
 //! [`open-web-server-wire`](https://github.com/aon-co-jp/open-web-server)
-//! から、path依存として利用される(`Rust-JSON`が`aruaru-db`等から
+//! から、path依存として利用される(`RJSON`が`aruaru-db`等から
 //! 利用されるのと同じ「独立リポジトリとして切り出し、必要な場所から
 //! path依存する」パターン)。
 
