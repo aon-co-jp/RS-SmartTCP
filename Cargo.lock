@@ -130,7 +130,6 @@ dependencies = [
  "cfg-if",
  "cipher",
  "cpufeatures",
- "rand_core",
 ]
 
 [[package]]
@@ -453,9 +452,9 @@ version = "0.0.1"
 dependencies = [
  "bincode",
  "bitflags",
+ "rstd-thiserror",
  "serde",
  "sha2",
- "thiserror",
  "tracing",
  "windows",
  "zfs_accel_hlsl",
@@ -518,17 +517,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f8dcc9c7d52a811697d2151c701e0d08956f92b0e24136cf4cf27b57a6a0d9bf"
 
 [[package]]
-name = "rand"
-version = "0.10.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c7f5fa3a058cd35567ef9bfa5e75732bee0f9e4c55fa90477bef2dfcdbc4be80"
-dependencies = [
- "chacha20",
- "getrandom 0.4.3",
- "rand_core",
-]
-
-[[package]]
 name = "rand_core"
 version = "0.10.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -568,10 +556,28 @@ version = "0.2.0"
 dependencies = [
  "chacha20poly1305",
  "open_raid_z_core",
- "rand",
  "rcgen",
+ "rstd-rand",
  "zfs_accel_hlsl",
 ]
+
+[[package]]
+name = "rstd-crypto"
+version = "0.1.0"
+source = "git+https://github.com/aon-co-jp/RStd#b19cbce3dfdff34193fb566a51e2e774baffbb55"
+
+[[package]]
+name = "rstd-rand"
+version = "0.1.0"
+source = "git+https://github.com/aon-co-jp/RStd#b19cbce3dfdff34193fb566a51e2e774baffbb55"
+dependencies = [
+ "rstd-crypto",
+]
+
+[[package]]
+name = "rstd-thiserror"
+version = "0.1.0"
+source = "git+https://github.com/aon-co-jp/RStd#b19cbce3dfdff34193fb566a51e2e774baffbb55"
 
 [[package]]
 name = "rustc_version"
@@ -1066,6 +1072,6 @@ name = "zfs_accel_hlsl"
 version = "0.0.1"
 dependencies = [
  "open-cpu",
- "thiserror",
+ "rstd-thiserror",
  "tracing",
 ]
